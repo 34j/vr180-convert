@@ -9,7 +9,7 @@ on:
 
 jobs:
   labels:
-    uses: 34j/.github/.github/workflows/labels.yml@20afedd6a09bde3acfc77ab4be11721aabfcf63f # main
+    uses: 34j/.github/.github/workflows/labels.yml@c82f5ee70f86e55e9bcfa743ca19670a0ac396fd # main
     permissions:
       contents: read
       issues: write
